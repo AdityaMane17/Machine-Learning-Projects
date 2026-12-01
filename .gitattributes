@@ -1,1 +1,2 @@
+.csv filter=lfs diff=lfs merge=lfs -text
 Fraud[[:space:]]Detection/Fraud.csv filter=lfs diff=lfs merge=lfs -text
